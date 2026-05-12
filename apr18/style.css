@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    max-width: screen;
+}
+body{
+    max-width: 1500px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+header{
+    max-width: 1500px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    max-width: 1500px;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-left: 50px;
+    padding-right: 80px;
+    font-size: 20px;
+    font-weight: 700;
+    position: absolute;
+    top: 0;  
+    z-index: 100;
+    color: white;
+    text-shadow: rgba(0, 0, 0, 0.88) 0px 4px 4px;
+}
+nav a{
+    color: white;
+}
+.nleft{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+nav button{
+    background-color: rgb(0, 159, 245, 0.71);
+    box-shadow: rgb(218, 211, 255, 1) 0px 4px 4px;
+    border-style: none;
+    width: 243px;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: white;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    padding-left: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+section:first-child{
+    background-image: url("./mi1.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    width: 1500px;
+    height: 1240px;
+    padding: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    top: 0px;
+}
+.text3{
+    font-size: 36px;
+    font-weight: 600;
+    height: 400px;
+    width: 650px;
+    border: rgba(90, 85, 85, 1) 11px solid;
+    background-color: rgb(255, 198, 17, 1);
+    color: black;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: rgb(0, 71, 255, 1) 0px 4px 4px;
+}
+.players ul{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    list-style: none;
+}
+main a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-size: 36px;
+    font-weight: 600;
+    color: black;
+    text-shadow: rgb(255, 194, 0, 1) 0px 4px 4px;
+    background-color: rgb(31, 31, 31, 1);
+    padding-bottom: 20px;
+    box-shadow: 5px 5px 20px 5px white;
+}
+section:last-child{
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+main h1{
+    padding-bottom: 100px;
+    font-size: 64px;
+    font-weight: 600;
+    color: rgb(90, 85, 85, 1);
+    text-shadow: white 0px 4px 4px;
+}
+section:last-child p{
+    width: 663px;
+    font-weight: 300;
+    font-size: 27px;
+}
+.pt{
+    width: 1500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 60px;
+    padding-bottom: 200px;
+}
+section:last-child button{
+    width: 278px;
+    height: 61px;
+    background-color: rgb(255, 194, 0, 1);
+    color: black;
+    font-size: 27px;
+    font-weight: 700;
+    font-style: bold;
+    border: none;
+    margin-top: 80px;
+    box-shadow: white 0px 7px 12.8px;
+    text-shadow: rgb(4, 4, 4, 0.81) 0px 4px 4px;
+}
+section:last-child button:hover{
+    background-color: rgb(83, 83, 83, 1);
+    color: white;
+}
+footer{
+    height: 158px;
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 194, 0, 1);
+}
+footer ul{
+    display: flex;
+    list-style: none;
+    gap: 50px; 
+    padding-right: 50px;
+}
